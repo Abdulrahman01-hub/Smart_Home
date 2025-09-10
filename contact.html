@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+
+    <div class="bg-[#2e3a3f] text-white text-sm px-5 py-2" data-aos="fade-down">
+        <div class="w-[80%] max-w-[1320px] mx-auto flex justify-between items-center">
+            <span>Need help? Call us 1-800-123-4567</span>
+            <div class="space-x-3 flex items-center">
+                <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer"
+                    class="text-sky-400 hover:text-sky-600" aria-label="Facebook">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.879v-6.987h-2.54v-2.892h2.54v-2.2c0-2.507 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.464h-1.26c-1.243 0-1.63.772-1.63 1.562v1.869h2.773l-.443 2.892h-2.33v6.987C18.343 21.128 22 16.991 22 12z" />
+                    </svg>
+                </a>
+                <a href="https://www.twitter.com" target="_blank" rel="noopener noreferrer"
+                    class="text-sky-400 hover:text-sky-600" aria-label="Twitter / X">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M18.244 2H21.5l-7.5 8.58L22 22h-6.634l-5.2-6.52L4.5 22H1.244l8.06-9.2L2 2h6.634l4.746 5.96L18.244 2z" />
+                    </svg>
+                </a>
+
+                <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer"
+                    class="text-sky-400 hover:text-sky-600" aria-label="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M7.75 2h8.5A5.75 5.75 0 0122 7.75v8.5A5.75 5.75 0 0116.25 22h-8.5A5.75 5.75 0 012 16.25v-8.5A5.75 5.75 0 017.75 2zm0 2A3.75 3.75 0 004 7.75v8.5A3.75 3.75 0 007.75 20h8.5a3.75 3.75 0 003.75-3.75v-8.5A3.75 3.75 0 0016.25 4h-8.5zm8.75 1.5a1.25 1.25 0 110 2.5 1.25 1.25 0 010-2.5zM12 7a5 5 0 110 10 5 5 0 010-10zm0 2a3 3 0 100 6 3 3 0 000-6z" />
+                    </svg>
+                </a>
+                <a href="https://www.github.com" target="_blank" rel="noopener noreferrer"
+                    class="text-sky-400 hover:text-sky-600" aria-label="GitHub">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M12 2C6.477 2 2 6.484 2 12.02c0 4.424 2.865 8.18 6.839 9.504.5.093.682-.217.682-.482 0-.237-.009-.868-.013-1.703-2.782.604-3.369-1.343-3.369-1.343-.454-1.157-1.11-1.466-1.11-1.466-.908-.62.07-.608.07-.608 1.004.07 1.532 1.031 1.532 1.031.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.03-2.688-.104-.253-.447-1.27.098-2.647 0 0 .84-.27 2.75 1.026a9.58 9.58 0 012.5-.336c.85.004 1.705.115 2.5.337 1.91-1.296 2.75-1.027 2.75-1.027.546 1.379.202 2.396.1 2.648.64.7 1.03 1.595 1.03 2.688 0 3.848-2.337 4.695-4.566 4.943.36.31.68.92.68 1.855 0 1.338-.012 2.419-.012 2.75 0 .268.18.58.688.48A10.02 10.02 0 0022 12.02C22 6.484 17.523 2 12 2z" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <nav class="bg-white border-b py-4" data-aos="fade-down" data-aos-delay="100">
+        <div class="w-[80%] max-w-[1320px] mx-auto flex flex-wrap justify-between items-center">
+            <div class="flex items-center text-xl font-semibold">
+                <a href="index.html">
+                    <img src="https://assets.nicepagecdn.com/d2cc3eaa/6313535/images/logo-smart3.png" alt="logo"
+                        class="w-20 h-auto mr-2 cursor-pointer" />
+                </a>
+            </div>
+
+            <ul class="flex flex-wrap gap-4 md:gap-6 items-center relative">
+                <li><a href="home.html" class="font-medium text-gray-800 hover:font-bold">Home</a></li>
+                <li><a href="about.html" class="font-medium text-gray-800 hover:font-bold">About Us</a></li>
+                <li><a href="contact.html" class="font-medium text-gray-800 hover:font-bold">Contact Us</a></li>
+                <li class="flex items-center relative">
+                    <button id="searchBtn" aria-label="Search" class="p-2 hover:bg-gray-200 rounded-full">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-gray-800" fill="none"
+                            viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 1110.5 3a7.5 7.5 0 016.15 13.65z" />
+                        </svg>
+                    </button>
+                    <div id="searchContainer"
+                        class="hidden ml-2 flex items-center border border-gray-300 rounded-md overflow-hidden">
+                        <input id="searchInput" type="text" placeholder="Search..."
+                            class="px-2 py-1 focus:outline-none w-40" />
+                        <button id="submitSearch"
+                            class="bg-sky-400 hover:bg-sky-500 text-white px-3 py-1 flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M14.752 11.168l-4.586-4.586m0 0L9 7.748m1.166 1.166l5.582 5.582a2 2 0 11-2.83 2.83l-5.58-5.58a2 2 0 112.83-2.83z" />
+                            </svg>
+                        </button>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <script>
+        const searchBtn = document.getElementById('searchBtn');
+        const searchContainer = document.getElementById('searchContainer');
+
+        searchBtn.addEventListener('click', () => {
+            searchContainer.classList.toggle('hidden');
+        });
+        document.addEventListener('click', (e) => {
+            if (!searchContainer.contains(e.target) && !searchBtn.contains(e.target)) {
+                searchContainer.classList.add('hidden');
+            }
+        });
+    </script>
+
+
+
+    <section class="relative bg-cover bg-center h-96"
+        style="background-image: url('https://assets.nicepagecdn.com/d2cc3eaa/6313535/images/young-woman-using-home-technology5-min.jpg');"
+        data-aos="zoom-in" data-aos-delay="350">
+        <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
+            <h1 class="text-white text-4xl font-bold" data-aos="fade-up" data-aos-delay="400">Contact Us</h1>
+        </div>
+    </section>
+
+    <section class="bg-gray-100 py-10" data-aos="fade-up" data-aos-delay="100">
+        <div class="text-center mb-8" data-aos="fade-up" data-aos-delay="150">
+            <h2 class="text-3xl font-semibold">Offices</h2>
+        </div>
+        <div class="flex justify-center gap-16">
+            <div class="text-center" data-aos="fade-right" data-aos-delay="200">
+                <h3 class="text-xl font-semibold">LDN</h3>
+                <p class="text-sm text-gray-600">london@smart.home</p>
+                <p class="text-sm">Suite 515 255 Julius Loaf, New Tannerside, VT 26458-0312</p>
+                <a href="https://www.google.com/maps"
+                    class="mt-4 inline-block px-6 py-2 bg-blue-500 text-white rounded-full">Google Map</a>
+            </div>
+
+            <div class="text-center" data-aos="fade-up" data-aos-delay="250">
+                <h3 class="text-xl font-semibold">NYC</h3>
+                <p class="text-sm text-gray-600">nyc@smart.home</p>
+                <p class="text-sm">8776 Pennsylvania St. Poughkeepsie, NY 12601</p>
+                <a href="https://www.google.com/maps"
+                    class="mt-4 inline-block px-6 py-2 bg-blue-500 text-white rounded-full">Google Map</a>
+            </div>
+
+            <div class="text-center" data-aos="fade-left" data-aos-delay="300">
+                <h3 class="text-xl font-semibold">SYD</h3>
+                <p class="text-sm text-gray-600">sydney@smart.home</p>
+                <p class="text-sm">199 George St, The Rocks NSW 2000, Australia</p>
+                <a href="https://www.google.com/maps"
+                    class="mt-4 inline-block px-6 py-2 bg-blue-500 text-white rounded-full">Google Map</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-gray-50" data-aos="fade-up" data-aos-duration="1000">
+        <div class="w-[80%] max-w-[1320px] mx-auto px-6 flex flex-wrap justify-center items-center gap-10">
+            <div class="bg-white p-8 rounded-xl shadow-lg w-full max-w-sm">
+                <h3 class="font-semibold text-2xl mb-4 text-gray-800">Make Smart Home Project</h3>
+                <p class="text-sm text-gray-500 mb-6">Sample text. Click to select the Text Element.</p>
+                <form>
+                    <label class="text-sm font-semibold text-gray-700">Name</label>
+                    <input type="text" placeholder="Enter your name"
+                        class="w-full mb-4 px-4 py-3 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+
+                    <label class="text-sm font-semibold text-gray-700">Email</label>
+                    <input type="email" placeholder="Enter a valid email"
+                        class="w-full mb-4 px-4 py-3 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+
+                    <label class="text-sm font-semibold text-gray-700">Message</label>
+                    <textarea placeholder="Enter your message"
+                        class="w-full mb-4 px-4 py-3 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+
+                    <button
+                        class="bg-blue-500 text-white px-6 py-3 rounded-lg font-semibold text-sm hover:bg-blue-600 transition duration-300">SEND</button>
+                </form>
+            </div>
+            <div class="w-full max-w-sm rounded-xl shadow-lg overflow-hidden" data-aos="zoom-in"
+                data-aos-duration="1000">
+                <img
+                    src="https://assets.nicepagecdn.com/d2cc3eaa/6313535/images/digital-tablet-screen-with-smart-home-controller-wooden-table_53876-102347.jpg" />
+            </div>
+        </div>
+    </section>
+    <section class="py-16" data-aos="fade-up" data-aos-duration="1500">
+        <h2 class="text-3xl font-semibold text-center mb-4">Find Us Here</h2>
+        <div class="flex justify-center">
+            <iframe
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-74.25909%2C40.477399%2C-73.700171%2C40.917577&layer=mapnik"
+                class="w-[80%] max-w-4xl h-[450px] rounded-lg shadow-md" style="border:0;" allowfullscreen=""
+                loading="lazy" data-aos="zoom-in" data-aos-duration="2000">
+            </iframe>
+        </div>
+    </section>
+
+
+    <footer class="bg-[#273238] text-gray-400 text-xs font-sans">
+        <div data-aos="fade-down"
+            class="max-w-[1200px] mx-auto px-6 py-10 border-b border-gray-700 flex flex-col items-center">
+            <h2 class="text-2xl font-semibold text-white mb-2">Ready to get started?</h2>
+            <p class="mb-4 text-sm">Let’s talk about creating your competitive advantage.</p>
+            <a href="#" class="bg-sky-500 text-white px-6 py-2 rounded-full font-semibold hover:bg-sky-600 transition">
+                TALK TO AN EXPERT
+            </a>
+        </div>
+
+        <div class="max-w-[1200px] mx-auto flex flex-wrap gap-10 justify-between px-6 py-12">
+            <div data-aos="fade-right" class="flex-1 min-w-[250px] space-y-2">
+                <img src="https://assets.nicepagecdn.com/d2cc3eaa/6313535/images/logo-smart3.png" class="w-20 mb-1"
+                    alt="Smart Home Logo" />
+                <p class="leading-tight text-[9px]">We offer fully customizable solutions that cater to individual
+                    needs.</p>
+                <p class="text-[10px] leading-snug">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="inline w-3 h-3 mr-1" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 11c-1.657 0-3-1.343-3-3s1.343-3 3-3 3 1.343 3 3-1.343 3-3 3z"></path>
+                        <path d="M12 21c-4.418 0-8-3.582-8-8a8 8 0 1116 0c0 4.418-3.582 8-8 8z"></path>
+                    </svg>
+                    7507 Dewey Route, East Darryville,<br />ME 36932, United States
+                </p>
+                <a href="#" class="text-sky-400 underline text-[9px]">show on map</a>
+                <div class="flex space-x-3 mt-2 text-gray-400 text-sm">
+                    <a href="#" aria-label="Facebook" class="hover:text-sky-400">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" class="w-5 h-5">
+                            <path
+                                d="M22.675 0h-21.35c-.732 0-1.325.592-1.325 1.325v21.351c0 .732.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.466.099 2.797.143v3.244l-1.918.001c-1.504 0-1.796.715-1.796 1.763v2.313h3.588l-.467 3.622h-3.121v9.294h6.116c.73 0 1.324-.592 1.324-1.324v-21.35c0-.733-.594-1.325-1.325-1.325z" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="X Twitter" class="hover:text-sky-400">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" class="w-5 h-5">
+                            <path
+                                d="M23.954 4.569a10 10 0 01-2.825.775 4.932 4.932 0 002.163-2.724 9.865 9.865 0 01-3.127 1.195 4.916 4.916 0 00-8.384 4.482A13.944 13.944 0 011.671 3.149a4.822 4.822 0 001.523 6.574 4.902 4.902 0 01-2.229-.616c-.054 2.28 1.581 4.415 3.949 4.89a4.935 4.935 0 01-2.224.084 4.92 4.92 0 004.6 3.417 9.868 9.868 0 01-6.102 2.105c-.395 0-.779-.023-1.158-.068a13.945 13.945 0 007.557 2.209c9.054 0 14.002-7.496 14.002-13.986 0-.21-.004-.423-.015-.633a9.936 9.936 0 002.459-2.548l.002-.003z" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Instagram" class="hover:text-sky-400">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" class="w-5 h-5">
+                            <path
+                                d="M7.75 2h8.5C19.55 2 22 4.45 22 7.75v8.5c0 3.3-2.45 5.75-5.75 5.75h-8.5C4.45 22 2 19.55 2 16.25v-8.5C2 4.45 4.45 2 7.75 2zM12 7.5a4.5 4.5 0 100 9 4.5 4.5 0 000-9zm0 7.5a3 3 0 110-6 3 3 0 010 6zm4.75-8.75a1.25 1.25 0 11-2.5 0 1.25 1.25 0 012.5 0z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div data-aos="fade-up" class="flex-1 min-w-[250px] border-l border-gray-600 pl-6">
+                <h4 class="font-semibold text-white mb-3">Need help?</h4>
+                <p class="mb-1">
+                    <a href="tel:+18001234567" class="hover:text-sky-400 text-sky-400 font-semibold">+1-800-123-4567</a>
+                </p>
+                <p class="text-[9px] mb-1">Monday – Friday: 9:00-20:00</p>
+                <p class="text-[9px] mb-4">Saturday: 11:00 – 15:00</p>
+                <p class="text-[9px]">smarthome@support.com</p>
+            </div>
+
+            <div data-aos="fade-left" class="flex-1 min-w-[250px] border-l border-gray-600 pl-6">
+                <h4 class="font-semibold text-white mb-3">Quick Links</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:text-sky-400">About Company</a></li>
+                    <li><a href="#" class="hover:text-sky-400">Our Services</a></li>
+                    <li><a href="#" class="hover:text-sky-400">Blog</a></li>
+                    <li><a href="#" class="hover:text-sky-400">Testimonials</a></li>
+                    <li><a href="#" class="hover:text-sky-400">Areas We Serve</a></li>
+                    <li><a href="#" class="hover:text-sky-400">Brands</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <button id="scrollToTopBtn"
+        class="fixed bottom-6 right-6 bg-gradient-to-r from-blue-500 to-indigo-500 text-white p-3 rounded-full shadow-lg hover:from-indigo-500 hover:to-blue-500 transition-all transform hover:scale-110 focus:outline-none backdrop-blur-sm border border-white/20"
+        aria-label="Scroll to Top">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 19V5m-7 7l7-7 7 7" stroke="white" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+        </svg>
+    </button>
+
+    <script>
+        const scrollToTopBtn = document.getElementById('scrollToTopBtn');
+
+        window.onscroll = function () {
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                scrollToTopBtn.style.display = 'flex';
+            } else {
+                scrollToTopBtn.style.display = 'none';
+            }
+        };
+
+        scrollToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+    <script>
+        AOS.init();
+    </script>
+
+</body>
+
+</html>

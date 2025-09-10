@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+    <div class="bg-[#2e3a3f] text-white text-sm px-5 py-2" data-aos="fade-down">
+        <div class="w-[80%] max-w-[1320px] mx-auto flex justify-between items-center">
+            <span>Need help? Call us 1-800-123-4567</span>
+            <div class="space-x-3 flex items-center">
+                <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer"
+                    class="text-sky-400 hover:text-sky-600" aria-label="Facebook">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.879v-6.987h-2.54v-2.892h2.54v-2.2c0-2.507 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.464h-1.26c-1.243 0-1.63.772-1.63 1.562v1.869h2.773l-.443 2.892h-2.33v6.987C18.343 21.128 22 16.991 22 12z" />
+                    </svg>
+                </a>
+                <a href="https://www.twitter.com" target="_blank" rel="noopener noreferrer"
+                    class="text-sky-400 hover:text-sky-600" aria-label="Twitter / X">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M18.244 2H21.5l-7.5 8.58L22 22h-6.634l-5.2-6.52L4.5 22H1.244l8.06-9.2L2 2h6.634l4.746 5.96L18.244 2z" />
+                    </svg>
+                </a>
+
+                <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer"
+                    class="text-sky-400 hover:text-sky-600" aria-label="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M7.75 2h8.5A5.75 5.75 0 0122 7.75v8.5A5.75 5.75 0 0116.25 22h-8.5A5.75 5.75 0 012 16.25v-8.5A5.75 5.75 0 017.75 2zm0 2A3.75 3.75 0 004 7.75v8.5A3.75 3.75 0 007.75 20h8.5a3.75 3.75 0 003.75-3.75v-8.5A3.75 3.75 0 0016.25 4h-8.5zm8.75 1.5a1.25 1.25 0 110 2.5 1.25 1.25 0 010-2.5zM12 7a5 5 0 110 10 5 5 0 010-10zm0 2a3 3 0 100 6 3 3 0 000-6z" />
+                    </svg>
+                </a>
+                <a href="https://www.github.com" target="_blank" rel="noopener noreferrer"
+                    class="text-sky-400 hover:text-sky-600" aria-label="GitHub">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M12 2C6.477 2 2 6.484 2 12.02c0 4.424 2.865 8.18 6.839 9.504.5.093.682-.217.682-.482 0-.237-.009-.868-.013-1.703-2.782.604-3.369-1.343-3.369-1.343-.454-1.157-1.11-1.466-1.11-1.466-.908-.62.07-.608.07-.608 1.004.07 1.532 1.031 1.532 1.031.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.03-2.688-.104-.253-.447-1.27.098-2.647 0 0 .84-.27 2.75 1.026a9.58 9.58 0 012.5-.336c.85.004 1.705.115 2.5.337 1.91-1.296 2.75-1.027 2.75-1.027.546 1.379.202 2.396.1 2.648.64.7 1.03 1.595 1.03 2.688 0 3.848-2.337 4.695-4.566 4.943.36.31.68.92.68 1.855 0 1.338-.012 2.419-.012 2.75 0 .268.18.58.688.48A10.02 10.02 0 0022 12.02C22 6.484 17.523 2 12 2z" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <nav class="bg-white border-b py-4" data-aos="fade-down" data-aos-delay="100">
+        <div class="w-[80%] max-w-[1320px] mx-auto flex flex-wrap justify-between items-center">
+            <div class="flex items-center text-xl font-semibold">
+                <a href="index.html">
+                    <img src="https://assets.nicepagecdn.com/d2cc3eaa/6313535/images/logo-smart3.png" alt="logo"
+                        class="w-20 h-auto mr-2 cursor-pointer" />
+                </a>
+            </div>
+
+            <ul class="flex flex-wrap gap-4 md:gap-6 items-center relative">
+                <li><a href="home.html" class="font-medium text-gray-800 hover:font-bold">Home</a></li>
+                <li><a href="about.html" class="font-medium text-gray-800 hover:font-bold">About Us</a></li>
+                <li><a href="contact.html" class="font-medium text-gray-800 hover:font-bold">Contact Us</a></li>
+                <li class="flex items-center relative">
+                    <button id="searchBtn" aria-label="Search" class="p-2 hover:bg-gray-200 rounded-full">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-gray-800" fill="none"
+                            viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 1110.5 3a7.5 7.5 0 016.15 13.65z" />
+                        </svg>
+                    </button>
+                    <div id="searchContainer"
+                        class="hidden ml-2 flex items-center border border-gray-300 rounded-md overflow-hidden">
+                        <input id="searchInput" type="text" placeholder="Search..."
+                            class="px-2 py-1 focus:outline-none w-40" />
+                        <button id="submitSearch"
+                            class="bg-sky-400 hover:bg-sky-500 text-white px-3 py-1 flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M14.752 11.168l-4.586-4.586m0 0L9 7.748m1.166 1.166l5.582 5.582a2 2 0 11-2.83 2.83l-5.58-5.58a2 2 0 112.83-2.83z" />
+                            </svg>
+                        </button>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="relative w-full h-[520px] md:h-[600px] bg-cover bg-center text-white"
+        style="background-image: url('https://assets.nicepagecdn.com/d2cc3eaa/6313535/images/rendering-smart-home-device6.jpg');"
+        data-aos="zoom-in">
+
+        <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+
+        <div class="relative z-10 flex flex-col items-center justify-center pt-24 md:pt-32 text-center">
+            <h1 class="text-3xl md:text-4xl font-bold text-white mb-4" data-aos="fade-up">Smart Home</h1>
+        </div>
+
+        <div class="absolute bottom-[-100px] left-1/2 transform -translate-x-1/2 z-20 w-full px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-6xl mx-auto">
+                <div class="bg-white text-gray-800 rounded-xl shadow-xl p-6 text-center" data-aos="fade-up"
+                    data-aos-delay="100">
+                    <div class="text-3xl mb-3 ">
+                        <img src="https://assets.nicepagecdn.com/d2cc3eaa/6313535/images/17176822.png" alt="">
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">Access Control</h3>
+                    <p class="text-xs text-gray-600 mb-4">
+                        Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+                        pariatur
+                    </p>
+                    <a href="#" class="text-xs font-bold underline">LEARN MORE</a>
+                </div>
+
+                <div class="bg-white text-gray-800 rounded-xl shadow-xl p-6 text-center" data-aos="fade-up"
+                    data-aos-delay="200">
+                    <div class="text-3xl mb-3">
+                        <img src="https://assets.nicepagecdn.com/d2cc3eaa/6313535/images/3403129.png" alt="">
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">Security</h3>
+                    <p class="text-xs text-gray-600 mb-4">Duis aute irure dolor in reprehenderit in voluptate.</p>
+                    <a href="#" class="text-xs font-bold underline">LEARN MORE</a>
+                </div>
+
+                <div class="bg-white text-gray-800 rounded-xl shadow-xl p-6 text-center" data-aos="fade-up"
+                    data-aos-delay="300">
+                    <div class="text-3xl mb-3">
+                        <img src="https://assets.nicepagecdn.com/d2cc3eaa/6313535/images/2668384.png" alt="">
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">IT Services</h3>
+                    <p class="text-xs text-gray-600 mb-4">Duis aute irure dolor in reprehenderit in voluptate.</p>
+                    <a href="#" class="text-xs font-bold underline">LEARN MORE</a>
+                </div>
+
+                <div class="bg-white text-gray-800 rounded-xl shadow-xl p-6 text-center" data-aos="fade-up"
+                    data-aos-delay="400">
+                    <div class="text-3xl mb-3">
+                        <img src="data:image/png;base64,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"
+                            alt="">
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">Doorbell Camera</h3>
+                    <p class="text-xs text-gray-600 mb-4">Duis aute irure dolor in reprehenderit in voluptate.</p>
+                    <a href="#" class="text-xs font-bold underline">LEARN MORE</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="h-[160px] md:h-[140px]"></div>
+
+    <section class="bg-gray-100 py-80 ">
+        <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right">
+                <h2 class="text-2xl font-semibold mb-6">About Smart Home</h2>
+                <ul class="space-y-3 text-sm text-gray-700">
+                    <li class="flex items-center"><span class="text-sky-500 mr-2">✔</span> Smart Lighting Setup</li>
+                    <li class="flex items-center"><span class="text-sky-500 mr-2">✔</span> Media Room Setup</li>
+                    <li class="flex items-center"><span class="text-sky-500 mr-2">✔</span> Home Theater Setup</li>
+                    <li class="flex items-center"><span class="text-sky-500 mr-2">✔</span> Smart Doorbell Installation
+                    </li>
+                    <li class="flex items-center"><span class="text-sky-500 mr-2">✔</span> Smart Thermostat Installation
+                    </li>
+                    <li class="flex items-center"><span class="text-sky-500 mr-2">✔</span> Smart Door Lock Installation
+                    </li>
+                </ul>
+                <button
+                    class="mt-6 px-5 py-2 border border-sky-400 text-sky-600 text-sm rounded-full hover:bg-sky-50 transition">
+                    GET INSPIRED
+                </button>
+            </div>
+
+            <div class="flex justify-center" data-aos="fade-left">
+                <img src="https://assets.nicepagecdn.com/d2cc3eaa/6313535/images/smart-speaker-house-control-inno.jpg"
+                    alt="Smart Device" class="rounded-xl w-full max-w-md object-cover" />
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-4 py-12">
+        <h2 class="text-center text-2xl font-semibold mb-8" data-aos="fade-up">Manage Everything</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+            <div class="relative rounded-lg overflow-hidden cursor-pointer group" data-aos="zoom-in"
+                data-aos-delay="100">
+                <img src="https://assets.nicepagecdn.com/d2cc3eaa/6313535/images/japanese-culture-house-entrance.jpg"
+                    alt="Outdoor CCTV"
+                    class="w-full h-56 object-cover rounded-lg transition-transform duration-300 group-hover:scale-105" />
+                <div class="absolute bottom-4 left-4 text-white">
+                    <h3 class="font-semibold text-sm mb-1">Outdoor CCTV</h3>
+                    <p class="text-xs opacity-75">Ut enim ad minim veniam</p>
+                </div>
+            </div>
+
+            <div class="relative rounded-lg overflow-hidden cursor-pointer group" data-aos="zoom-in"
+                data-aos-delay="200">
+                <img src="https://assets.nicepagecdn.com/d2cc3eaa/6313535/images/blurry-man-working-laptop-front.jpg"
+                    alt="Temperature Controller"
+                    class="w-full h-56 object-cover rounded-lg transition-transform duration-300 group-hover:scale-105" />
+                <div class="absolute bottom-4 left-4 text-white">
+                    <h3 class="font-semibold text-sm mb-1">Temperature Controller</h3>
+                    <p class="text-xs opacity-75">Ut enim ad minim veniam</p>
+                </div>
+            </div>
+
+            <div class="relative rounded-lg overflow-hidden cursor-pointer group" data-aos="zoom-in"
+                data-aos-delay="300">
+                <img src="https://assets.nicepagecdn.com/d2cc3eaa/6313535/images/man-holding-smartphone-with-home.jpg"
+                    alt="Tracking"
+                    class="w-full h-56 object-cover rounded-lg transition-transform duration-300 group-hover:scale-105" />
+                <div class="absolute bottom-4 left-4 text-white">
+                    <h3 class="font-semibold text-sm mb-1">Tracking</h3>
+                    <p class="text-xs opacity-75">Ut enim ad minim veniam</p>
+                </div>
+            </div>
+
+            <div class="relative rounded-lg overflow-hidden cursor-pointer group" data-aos="zoom-in"
+                data-aos-delay="400">
+                <img src="https://assets.nicepagecdn.com/d2cc3eaa/6313535/images/woman-holding-smart-speaker-side.jpg"
+                    alt="Smart Speaker"
+                    class="w-full h-56 object-cover rounded-lg transition-transform duration-300 group-hover:scale-105" />
+                <div class="absolute bottom-4 left-4 text-white">
+                    <h3 class="font-semibold text-sm mb-1">Smart Speaker</h3>
+                    <p class="text-xs opacity-75">Ut enim ad minim veniam</p>
+                </div>
+            </div>
+
+            <div class="relative rounded-lg overflow-hidden cursor-pointer group" data-aos="zoom-in"
+                data-aos-delay="500">
+                <img src="https://assets.nicepagecdn.com/d2cc3eaa/6313535/images/view-modern-photorealistic-lamp.jpg"
+                    alt="Smart Lamp"
+                    class="w-full h-56 object-cover rounded-lg transition-transform duration-300 group-hover:scale-105" />
+                <div class="absolute bottom-4 left-4 text-white">
+                    <h3 class="font-semibold text-sm mb-1">Smart Lamp</h3>
+                    <p class="text-xs opacity-75">Ut enim ad minim veniam</p>
+                </div>
+            </div>
+
+            <div class="relative rounded-lg overflow-hidden cursor-pointer group" data-aos="zoom-in"
+                data-aos-delay="600">
+                <img src="https://assets.nicepagecdn.com/d2cc3eaa/6313535/images/high-angle-man-working-eco-frien.jpg"
+                    alt="Architecture Plan"
+                    class="w-full h-56 object-cover rounded-lg transition-transform duration-300 group-hover:scale-105" />
+                <div class="absolute bottom-4 left-4 text-white">
+                    <h3 class="font-semibold text-sm mb-1">Architecture Plan</h3>
+                    <p class="text-xs opacity-75">Ut enim ad minim veniam</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="relative w-full h-[500px] bg-cover bg-center flex items-center justify-center text-center px-4"
+        style="background-image: url('https://assets.nicepagecdn.com/d2cc3eaa/6313535/images/digital-tablet-screen-with-smart-home-controller-wooden-table5.jpg');"
+        data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="300" data-aos-offset="0">
+
+        <div class="absolute inset-0 bg-black bg-opacity-60"></div>
+
+        <div class="relative z-10 max-w-2xl text-white">
+            <h2 class="text-3xl md:text-4xl font-semibold mb-4" data-aos="fade-up" data-aos-delay="500">Ready to build a
+                smarter home?</h2>
+            <p class="text-sm md:text-base mb-6 font-light" data-aos="fade-up" data-aos-delay="700">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                dolore magna aliqua. Ut enim ad minim veniam.
+            </p>
+            <button
+                class="px-6 py-2 border border-white rounded-full hover:bg-white hover:text-black transition font-medium text-sm"
+                data-aos="zoom-in" data-aos-delay="900">
+                GET FREE ESTIMATE
+            </button>
+        </div>
+    </section>
+
+    <div class="my-20"></div>
+
+    <section
+        class="flex flex-col md:flex-row items-center bg-gray-100 py-16 px-6 md:px-12 max-w-6xl mx-auto rounded-xl shadow-lg relative z-20"
+        data-aos="fade-up" data-aos-delay="200">
+
+        <div class="w-full md:w-1/2 mb-8 md:mb-0 flex justify-center" data-aos="fade-right" data-aos-delay="400">
+            <img src="https://assets.nicepagecdn.com/d2cc3eaa/6313535/images/person-holding-smartphone-with-h.jpg"
+                alt="Smart Home Control" class="rounded-lg shadow-md max-h-[350px] w-full md:w-[90%] object-cover" />
+        </div>
+
+        <div class="w-full md:w-1/2 text-center md:text-left px-4" data-aos="fade-left" data-aos-delay="600">
+            <h3 class="text-2xl font-semibold mb-4 text-gray-800">About Smart Homes</h3>
+            <p class="mb-6 text-sm text-gray-700 leading-relaxed">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.
+            </p>
+
+            <div class="flex flex-wrap justify-center md:justify-start gap-10 text-gray-700">
+                <div class="text-center" data-aos="zoom-in" data-aos-delay="800">
+                    <div class="text-xl font-bold text-sky-500">300+</div>
+                    <div class="text-xs mt-1">HAPPY CLIENTS</div>
+                </div>
+                <div class="text-center" data-aos="zoom-in" data-aos-delay="900">
+                    <div class="text-xl font-bold text-sky-500">10+</div>
+                    <div class="text-xs mt-1">YEARS OF EXPERIENCE</div>
+                </div>
+                <div class="text-center" data-aos="zoom-in" data-aos-delay="1000">
+                    <div class="text-xl font-bold text-sky-500">17</div>
+                    <div class="text-xs mt-1">AWARDS</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 px-4 text-center">
+        <h2 class="text-3xl font-semibold mb-12" data-aos="fade-up">What People Say?</h2>
+
+        <div class="flex flex-col md:flex-row gap-6 justify-center items-start max-w-6xl mx-auto">
+            <div class="bg-white rounded-2xl shadow p-6 w-full md:w-80 text-left" data-aos="fade-right"
+                data-aos-delay="100">
+                <h3 class="font-semibold text-lg mb-2">Stella Larson</h3>
+                <p class="text-sm text-gray-700 mb-6">
+                    Proin sed libero enim sed faucibus turpis. At imperdiet dui accumsan sit amet nulla facilisi morbi
+                    tempus.
+                    Ut sem nulla pharetra diam sit amet nisl.
+                </p>
+                <hr class="border-t border-blue-100 mb-3" />
+                <p class="text-xs text-blue-300 font-medium">MONDAY, MAY 2024</p>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow p-6 w-full md:w-80 text-left" data-aos="fade-up"
+                data-aos-delay="200">
+                <h3 class="font-semibold text-lg mb-2">Nick Johnson</h3>
+                <p class="text-sm text-gray-700 mb-6">
+                    Proin sed libero enim sed faucibus turpis. At imperdiet dui accumsan sit amet nulla facilisi morbi
+                    tempus.
+                    Ut sem nulla pharetra diam sit amet nisl.
+                </p>
+                <hr class="border-t border-blue-100 mb-3" />
+                <p class="text-xs text-blue-300 font-medium">MONDAY, JUNE 2024</p>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow p-6 w-full md:w-80 text-left" data-aos="fade-left"
+                data-aos-delay="300">
+                <h3 class="font-semibold text-lg mb-2">Olga Ivanova</h3>
+                <p class="text-sm text-gray-700 mb-6">
+                    Proin sed libero enim sed faucibus turpis. At imperdiet dui accumsan sit amet nulla facilisi morbi
+                    tempus.
+                    Ut sem nulla pharetra diam sit amet nisl.
+                </p>
+                <hr class="border-t border-blue-100 mb-3" />
+                <p class="text-xs text-blue-300 font-medium">MONDAY, MAY 2024</p>
+            </div>
+        </div>
+    </section>
+    <section class="bg-gray-100 py-16 px-4 text-center">
+        <h2 class="text-3xl font-semibold mb-4" data-aos="fade-up">Our Works</h2>
+        <p class="text-gray-600 mb-1" data-aos="fade-up" data-aos-delay="100">
+            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+        </p>
+        <p class="text-gray-600 mb-10" data-aos="fade-up" data-aos-delay="200">
+            Excepteur sint occaecat cupidatat non proident.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+            <img src="https://assets.nicepagecdn.com/d2cc3eaa/88834/images/ff3.jpg" alt="Work 1"
+                class="rounded-lg shadow-md w-full h-52 object-cover" data-aos="zoom-in" data-aos-delay="100" />
+
+            <img src="https://assets.nicepagecdn.com/d2cc3eaa/88834/images/ffg4.jpg" alt="Work 2"
+                class="rounded-lg shadow-md w-full h-52 object-cover" data-aos="zoom-in" data-aos-delay="200" />
+
+            <img src="https://assets.nicepagecdn.com/d2cc3eaa/88834/images/dfdfe.jpg" alt="Work 3"
+                class="rounded-lg shadow-md w-full h-52 object-cover" data-aos="zoom-in" data-aos-delay="300" />
+
+            <img src="https://assets.nicepagecdn.com/d2cc3eaa/88834/images/ddddd.jpg" alt="Work 4"
+                class="rounded-lg shadow-md w-full h-52 object-cover" data-aos="zoom-in" data-aos-delay="400" />
+
+            <img src="https://assets.nicepagecdn.com/d2cc3eaa/88834/images/rttr.jpg" alt="Work 5"
+                class="rounded-lg shadow-md w-full h-52 object-cover" data-aos="zoom-in" data-aos-delay="500" />
+
+            <img src="https://assets.nicepagecdn.com/d2cc3eaa/88834/images/333.jpg" alt="Work 6"
+                class="rounded-lg shadow-md w-full h-52 object-cover" data-aos="zoom-in" data-aos-delay="600" />
+        </div>
+    </section>
+    <section class="relative w-full h-[220px] md:h-[300px] lg:h-[380px] bg-cover bg-center"
+        style="background-image: url('https://assets.nicepagecdn.com/d2cc3eaa/6313535/images/young-woman-using-home-technology7.jpg');"
+        data-aos="fade-up" data-aos-duration="1000">
+        <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+
+        <div class="relative z-10 flex flex-col items-center justify-center h-full text-center px-4">
+            <h2 class="text-white text-lg md:text-xl lg:text-2xl font-semibold mb-2" data-aos="fade-in"
+                data-aos-duration="1500">
+                All devices sync together at your home
+            </h2>
+            <p class="text-white text-sm md:text-base max-w-xl mb-4" data-aos="fade-in" data-aos-duration="2000">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Est ea deserunt tempore incidunt ab laborum ea
+                dolore magnam eligendi. Ullam est ratione veniam...
+            </p>
+            <a href="#"
+                class="px-5 py-2 bg-white text-gray-800 text-sm font-semibold rounded hover:bg-gray-200 transition"
+                data-aos="zoom-in" data-aos-duration="2500">
+                LEARN MORE
+            </a>
+        </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-6 py-12 flex flex-col lg:flex-row items-center justify-between gap-10"
+        data-aos="fade-up" data-aos-duration="1500">
+        <div class="flex-1">
+            <h2 class="text-2xl md:text-3xl font-semibold text-gray-800 mb-8" data-aos="fade-in"
+                data-aos-duration="2000">
+                Your home’s all-in-one display hub
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div data-aos="fade-up" data-aos-duration="2000">
+                    <h3 class="text-lg font-medium text-gray-900 border-b border-gray-300 pb-1 mb-2">Google Assistant
+                    </h3>
+                    <p class="text-sm text-gray-600">Sample text. Click to select the Text Element.</p>
+                </div>
+                <div data-aos="fade-up" data-aos-duration="2500">
+                    <h3 class="text-lg font-medium text-gray-900 border-b border-gray-300 pb-1 mb-2">Chrome Cast
+                        Built-In</h3>
+                    <p class="text-sm text-gray-600">Sample text. Click to select the Text Element.</p>
+                </div>
+                <div data-aos="fade-up" data-aos-duration="3000">
+                    <h3 class="text-lg font-medium text-gray-900 border-b border-gray-300 pb-1 mb-2">6.5MP Camera</h3>
+                    <p class="text-sm text-gray-600">Sample text. Click to select the Text Element.</p>
+                </div>
+                <div data-aos="fade-up" data-aos-duration="3500">
+                    <h3 class="text-lg font-medium text-gray-900 border-b border-gray-300 pb-1 mb-2">10in HD Display
+                    </h3>
+                    <p class="text-sm text-gray-600">Sample text. Click to select the Text Element.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="flex-1">
+            <img src="https://assets.nicepagecdn.com/d2cc3eaa/6313535/images/676.jpg" alt="Display Hub"
+                class="rounded-[2rem] w-full max-w-md mx-auto" data-aos="fade-left" data-aos-duration="2000" />
+        </div>
+    </section>
+
+    <section class="bg-[#f4f9fc] py-16" data-aos="fade-up" data-aos-duration="1500">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h2 class="text-2xl md:text-3xl font-semibold text-gray-800 mb-4">Our Team</h2>
+            <p class="text-gray-600 mb-12 max-w-2xl mx-auto">
+                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+                consequat.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 justify-center">
+                <div class="bg-white p-6 rounded-2xl shadow-sm" data-aos="flip-left" data-aos-duration="2000">
+                    <img src="https://images01.nicepagecdn.com/c461c07a441a5d220e8feb1a/39261fbbefa65d409eb3d909/b5f9e7f9-f0cf-42fb-96c9-3156bc7d64a2.jpg"
+                        alt="Bob Brown" class="w-28 h-28 mx-auto rounded-xl object-cover mb-4" />
+                    <h3 class="text-lg font-medium text-gray-800">Bob Brown</h3>
+                    <p class="text-sm text-gray-500">creative leader</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm" data-aos="flip-left" data-aos-duration="2500">
+                    <img src="https://images01.nicepagecdn.com/c461c07a441a5d220e8feb1a/6ae86b907f44543284a736f4/13064dd8-b859-4a0d-8b5b-0944d529a9c2.jpg"
+                        alt="Mary Smith" class="w-28 h-28 mx-auto rounded-xl object-cover mb-4" />
+                    <h3 class="text-lg font-medium text-gray-800">Mary Smith</h3>
+                    <p class="text-sm text-gray-500">Chief Accountant</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm" data-aos="flip-left" data-aos-duration="3000">
+                    <img src="https://images01.nicepagecdn.com/c461c07a441a5d220e8feb1a/0e453705dc725e089d6e2749/1.jpg"
+                        alt="Nick Dark" class="w-28 h-28 mx-auto rounded-xl object-cover mb-4" />
+                    <h3 class="text-lg font-medium text-gray-800">Nick Dark</h3>
+                    <p class="text-sm text-gray-500">sales manager</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <p class="text-sm text-gray-600 text-center mt-8">
+        Images from <a href="https://www.freepik.com" target="_blank"
+            class="underline font-medium hover:text-blue-500">Freepik</a>
+    </p>
+
+    <section class="max-w-3xl mx-auto px-4 py-16">
+        <h2 class="text-3xl font-semibold text-center mb-2">Facts & Questions</h2>
+        <p class="text-sm text-gray-500 text-center mb-8">
+            Sample text. Click to select the text box. Click again or double click to start editing the text.
+        </p>
+
+        <div class="space-y-4">
+
+            <details class="group rounded-full bg-gray-100 px-6 py-4 cursor-pointer">
+                <summary class="flex justify-between items-center font-semibold text-black list-none">
+                    <span>How much does it cost?</span>
+                    <span class="transition-transform duration-200 group-open:rotate-45">+</span>
+                </summary>
+            </details>
+
+            <details class="group rounded-full bg-gray-100 px-6 py-4 cursor-pointer">
+                <summary class="flex justify-between items-center font-semibold text-black list-none">
+                    <span>How Fast Are Your Services?</span>
+                    <span class="transition-transform duration-200 group-open:rotate-45">+</span>
+                </summary>
+            </details>
+
+            <details class="group rounded-full bg-gray-100 px-6 py-4 cursor-pointer">
+                <summary class="flex justify-between items-center font-semibold text-black list-none">
+                    <span>What types of customers have you worked with?</span>
+                    <span class="transition-transform duration-200 group-open:rotate-45">+</span>
+                </summary>
+            </details>
+
+            <details class="group rounded-full bg-gray-100 px-6 py-4 cursor-pointer">
+                <summary class="flex justify-between items-center font-semibold text-black list-none">
+                    <span>How Can I Contact You?</span>
+                    <span class="transition-transform duration-200 group-open:rotate-45">+</span>
+                </summary>
+            </details>
+        </div>
+    </section>
+    <section class="py-16" data-aos="fade-up" data-aos-duration="1500">
+        <h2 class="text-3xl font-semibold text-center mb-4">Find Us Here</h2>
+        <div class="flex justify-center">
+            <iframe
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-74.25909%2C40.477399%2C-73.700171%2C40.917577&layer=mapnik"
+                class="w-[80%] max-w-4xl h-[450px] rounded-lg shadow-md" style="border:0;" allowfullscreen=""
+                loading="lazy" data-aos="zoom-in" data-aos-duration="2000">
+            </iframe>
+        </div>
+    </section>
+
+
+    <footer class="bg-[#273238] text-gray-400 text-xs font-sans">
+        <div data-aos="fade-down"
+            class="max-w-[1200px] mx-auto px-6 py-10 border-b border-gray-700 flex flex-col items-center">
+            <h2 class="text-2xl font-semibold text-white mb-2">Ready to get started?</h2>
+            <p class="mb-4 text-sm">Let’s talk about creating your competitive advantage.</p>
+            <a href="#" class="bg-sky-500 text-white px-6 py-2 rounded-full font-semibold hover:bg-sky-600 transition">
+                TALK TO AN EXPERT
+            </a>
+        </div>
+
+        <div class="max-w-[1200px] mx-auto flex flex-wrap gap-10 justify-between px-6 py-12">
+            <div data-aos="fade-right" class="flex-1 min-w-[250px] space-y-2">
+                <img src="https://assets.nicepagecdn.com/d2cc3eaa/6313535/images/logo-smart3.png" class="w-20 mb-1"
+                    alt="Smart Home Logo" />
+                <p class="leading-tight text-[9px]">We offer fully customizable solutions that cater to individual
+                    needs.</p>
+                <p class="text-[10px] leading-snug">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="inline w-3 h-3 mr-1" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 11c-1.657 0-3-1.343-3-3s1.343-3 3-3 3 1.343 3 3-1.343 3-3 3z"></path>
+                        <path d="M12 21c-4.418 0-8-3.582-8-8a8 8 0 1116 0c0 4.418-3.582 8-8 8z"></path>
+                    </svg>
+                    7507 Dewey Route, East Darryville,<br />ME 36932, United States
+                </p>
+                <a href="#" class="text-sky-400 underline text-[9px]">show on map</a>
+                <div class="flex space-x-3 mt-2 text-gray-400 text-sm">
+                    <a href="#" aria-label="Facebook" class="hover:text-sky-400">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" class="w-5 h-5">
+                            <path
+                                d="M22.675 0h-21.35c-.732 0-1.325.592-1.325 1.325v21.351c0 .732.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.466.099 2.797.143v3.244l-1.918.001c-1.504 0-1.796.715-1.796 1.763v2.313h3.588l-.467 3.622h-3.121v9.294h6.116c.73 0 1.324-.592 1.324-1.324v-21.35c0-.733-.594-1.325-1.325-1.325z" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="X Twitter" class="hover:text-sky-400">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" class="w-5 h-5">
+                            <path
+                                d="M23.954 4.569a10 10 0 01-2.825.775 4.932 4.932 0 002.163-2.724 9.865 9.865 0 01-3.127 1.195 4.916 4.916 0 00-8.384 4.482A13.944 13.944 0 011.671 3.149a4.822 4.822 0 001.523 6.574 4.902 4.902 0 01-2.229-.616c-.054 2.28 1.581 4.415 3.949 4.89a4.935 4.935 0 01-2.224.084 4.92 4.92 0 004.6 3.417 9.868 9.868 0 01-6.102 2.105c-.395 0-.779-.023-1.158-.068a13.945 13.945 0 007.557 2.209c9.054 0 14.002-7.496 14.002-13.986 0-.21-.004-.423-.015-.633a9.936 9.936 0 002.459-2.548l.002-.003z" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Instagram" class="hover:text-sky-400">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" class="w-5 h-5">
+                            <path
+                                d="M7.75 2h8.5C19.55 2 22 4.45 22 7.75v8.5c0 3.3-2.45 5.75-5.75 5.75h-8.5C4.45 22 2 19.55 2 16.25v-8.5C2 4.45 4.45 2 7.75 2zM12 7.5a4.5 4.5 0 100 9 4.5 4.5 0 000-9zm0 7.5a3 3 0 110-6 3 3 0 010 6zm4.75-8.75a1.25 1.25 0 11-2.5 0 1.25 1.25 0 012.5 0z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div data-aos="fade-up" class="flex-1 min-w-[250px] border-l border-gray-600 pl-6">
+                <h4 class="font-semibold text-white mb-3">Need help?</h4>
+                <p class="mb-1">
+                    <a href="tel:+18001234567" class="hover:text-sky-400 text-sky-400 font-semibold">+1-800-123-4567</a>
+                </p>
+                <p class="text-[9px] mb-1">Monday – Friday: 9:00-20:00</p>
+                <p class="text-[9px] mb-4">Saturday: 11:00 – 15:00</p>
+                <p class="text-[9px]">smarthome@support.com</p>
+            </div>
+
+            <div data-aos="fade-left" class="flex-1 min-w-[250px] border-l border-gray-600 pl-6">
+                <h4 class="font-semibold text-white mb-3">Quick Links</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:text-sky-400">About Company</a></li>
+                    <li><a href="#" class="hover:text-sky-400">Our Services</a></li>
+                    <li><a href="#" class="hover:text-sky-400">Blog</a></li>
+                    <li><a href="#" class="hover:text-sky-400">Testimonials</a></li>
+                    <li><a href="#" class="hover:text-sky-400">Areas We Serve</a></li>
+                    <li><a href="#" class="hover:text-sky-400">Brands</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <button id="scrollToTopBtn"
+        class="fixed bottom-6 right-6 bg-gradient-to-r from-blue-500 to-indigo-500 text-white p-3 rounded-full shadow-lg hover:from-indigo-500 hover:to-blue-500 transition-all transform hover:scale-110 focus:outline-none backdrop-blur-sm border border-white/20"
+        aria-label="Scroll to Top">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 19V5m-7 7l7-7 7 7" stroke="white" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+        </svg>
+    </button>
+
+    <script>
+        const scrollToTopBtn = document.getElementById('scrollToTopBtn');
+
+        window.onscroll = function () {
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                scrollToTopBtn.style.display = 'flex';
+            } else {
+                scrollToTopBtn.style.display = 'none';
+            }
+        };
+
+        scrollToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+        AOS.init({
+            once: false,
+            duration: 800
+        });
+    </script>
+</body>
+
+</html>
